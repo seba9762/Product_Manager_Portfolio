@@ -1,0 +1,1753 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Gauri Advani - Product Manager</title>
+  <meta name="description" content="Product Manager with 4.5 years of experience in Product Development, Launches, and Stakeholder Management">
+  <meta name="author" content="Gauri Advani">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      min-height: 100vh;
+      padding: 0;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    .hero-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      position: relative;
+      background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+    }
+
+    .hero-content {
+      max-width: 800px;
+      text-align: center;
+      color: white;
+      animation: fadeInUp 1s ease-out;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .profile-image {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      border: 6px solid rgba(255, 255, 255, 0.3);
+      margin: 0 auto 30px;
+      object-fit: cover;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+      animation: float 3s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-10px); }
+    }
+
+    .hero-content h1 {
+      font-size: 56px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      letter-spacing: -1px;
+    }
+
+    .hero-content .tagline {
+      font-size: 24px;
+      font-weight: 400;
+      margin-bottom: 15px;
+      opacity: 0.95;
+    }
+
+    .hero-content .subtitle {
+      font-size: 18px;
+      font-weight: 300;
+      opacity: 0.9;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 40px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 32px;
+      background: white;
+      color: #667eea;
+      text-decoration: none;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 16px;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+      background: #f8f9ff;
+    }
+
+    .btn i {
+      font-size: 18px;
+    }
+
+    .scroll-indicator {
+      position: absolute;
+      bottom: 40px;
+      left: 50%;
+      transform: translateX(-50%);
+      color: white;
+      font-size: 32px;
+      animation: bounce 2s infinite;
+      cursor: pointer;
+    }
+
+    @keyframes bounce {
+      0%, 20%, 50%, 80%, 100% { transform: translateX(-50%) translateY(0); }
+      40% { transform: translateX(-50%) translateY(-10px); }
+      60% { transform: translateX(-50%) translateY(-5px); }
+    }
+
+    .main-content {
+      background: white;
+      position: relative;
+      z-index: 1;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 80px 40px;
+    }
+
+    .section {
+      margin-bottom: 100px;
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .section-header {
+      margin-bottom: 50px;
+      text-align: center;
+    }
+
+    .section-title {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 15px;
+      color: #1a1a1a;
+      position: relative;
+      display: inline-block;
+    }
+
+    .section-title::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 4px;
+      background: linear-gradient(90deg, #667eea, #764ba2);
+      border-radius: 2px;
+    }
+
+    .section-subtitle {
+      font-size: 18px;
+      color: #666;
+      margin-top: 20px;
+      max-width: 700px;
+      margin-left: auto;
+      margin-right: auto;
+      line-height: 1.7;
+    }
+
+    .about-content {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .about-text {
+      font-size: 17px;
+      line-height: 1.8;
+      color: #4a4a4a;
+    }
+
+    .about-text p {
+      margin-bottom: 20px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .stat-card {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 30px;
+      border-radius: 16px;
+      color: white;
+      text-align: center;
+      transition: transform 0.3s ease;
+    }
+
+    .stat-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .stat-number {
+      font-size: 36px;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .stat-label {
+      font-size: 14px;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
+    /* Nutshell Section Styles */
+    .nutshell-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 40px;
+      flex-wrap: wrap;
+    }
+
+    .nutshell-tabs .tab {
+      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
+      border: 2px solid #e8ecff;
+      padding: 14px 28px;
+      border-radius: 50px;
+      color: #667eea;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      outline: none;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .nutshell-tabs .tab i {
+      font-size: 18px;
+    }
+
+    .nutshell-tabs .tab:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+      border-color: #667eea;
+    }
+
+    .nutshell-tabs .tab.active {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border-color: #667eea;
+      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    .tab-content {
+      display: none;
+    }
+
+    .tab-content.active {
+      display: block;
+      animation: fadeIn 0.5s ease-out;
+    }
+
+    .skills-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 30px;
+    }
+
+    .skill-category {
+      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
+      padding: 35px;
+      border-radius: 20px;
+      border: 2px solid #f0f0f0;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .skill-category::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #667eea, #764ba2);
+    }
+
+    .skill-category:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+      border-color: #667eea;
+    }
+
+    .skill-category h3 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .skill-category h3 i {
+      color: #667eea;
+      font-size: 24px;
+    }
+
+    .skill-list {
+      list-style: none;
+    }
+
+    .skill-list li {
+      font-size: 15px;
+      color: #555;
+      padding: 10px 0;
+      border-bottom: 1px solid #f0f0f0;
+      line-height: 1.6;
+    }
+
+    .skill-list li:last-child {
+      border-bottom: none;
+    }
+
+    .skill-list li::before {
+      content: '✓';
+      color: #667eea;
+      font-weight: bold;
+      margin-right: 10px;
+    }
+
+    .experience-card, .education-card {
+      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
+      padding: 35px;
+      border-radius: 20px;
+      border: 2px solid #f0f0f0;
+      transition: all 0.3s ease;
+      position: relative;
+      overflow: hidden;
+      margin-bottom: 25px;
+    }
+
+    .experience-card::before, .education-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(90deg, #667eea, #764ba2);
+    }
+
+    .experience-card:hover, .education-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
+      border-color: #667eea;
+    }
+
+    .experience-card h3, .education-card h3 {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .experience-card h3 i, .education-card h3 i {
+      color: #667eea;
+      font-size: 24px;
+    }
+
+    .experience-card .date, .education-card .date {
+      font-size: 14px;
+      color: #667eea;
+      font-weight: 600;
+      margin-bottom: 15px;
+    }
+
+    .experience-card p, .education-card p {
+      font-size: 15px;
+      color: #555;
+      line-height: 1.7;
+    }
+
+     /* Projects Section */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 35px;
+    }
+
+    .project-card {
+      background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+      border-radius: 20px;
+      padding: 0;
+      transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      border: 2px solid #e8ecff;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 20px 50px rgba(102, 126, 234, 0.2);
+      border-color: #667eea;
+    }
+
+    .project-header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 30px;
+    }
+
+    .project-title {
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .project-subtitle {
+      font-size: 14px;
+      opacity: 0.9;
+      font-weight: 500;
+    }
+
+    .project-body {
+      padding: 30px;
+      flex-grow: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .project-description {
+      font-size: 15px;
+      line-height: 1.7;
+      color: #555;
+      margin-bottom: 25px;
+      flex-grow: 1;
+    }
+
+    .project-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+
+    .metric-item {
+      text-align: center;
+      padding: 15px;
+      background: #f8f9ff;
+      border-radius: 12px;
+      border: 1px solid #e8ecff;
+    }
+
+    .metric-value {
+      font-size: 24px;
+      font-weight: 800;
+      color: #667eea;
+      margin-bottom: 5px;
+    }
+
+    .metric-label {
+      font-size: 12px;
+      color: #888;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      font-weight: 600;
+    }
+
+    .project-actions {
+      display: flex;
+      gap: 10px;
+      margin-top: auto;
+    }
+
+    .btn-view-details {
+      flex: 1;
+      padding: 12px 24px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .btn-view-details:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+    }
+
+    /* Modal Styles */
+    .modal {
+      display: none;
+      position: fixed;
+      z-index: 1000;
+      left: 0;
+      top: 0;
+      width: 100%;
+      height: 100%;
+      overflow: auto;
+      background-color: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(5px);
+      animation: fadeIn 0.3s ease;
+    }
+
+    .modal.active {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-content {
+      background: white;
+      border-radius: 20px;
+      width: 100%;
+      max-width: 900px;
+      max-height: 90vh;
+      overflow-y: auto;
+      position: relative;
+      animation: slideUp 0.4s ease;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.3);
+    }
+
+    @keyframes slideUp {
+      from {
+        opacity: 0;
+        transform: translateY(50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .modal-header {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 40px;
+      border-radius: 20px 20px 0 0;
+      position: relative;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      width: 40px;
+      height: 40px;
+      background: rgba(255, 255, 255, 0.2);
+      border: none;
+      border-radius: 50%;
+      color: white;
+      font-size: 24px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s ease;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: rotate(90deg);
+    }
+
+    .modal-title {
+      font-size: 32px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .modal-subtitle {
+      font-size: 18px;
+      opacity: 0.9;
+    }
+
+    .modal-body {
+      padding: 40px;
+    }
+
+    .modal-section {
+      margin-bottom: 35px;
+    }
+
+    .modal-section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: #1a1a1a;
+      margin-bottom: 15px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .modal-section-title i {
+      color: #667eea;
+    }
+
+    .modal-section p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    .modal-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .modal-list li {
+      padding: 12px 0 12px 30px;
+      position: relative;
+      font-size: 16px;
+      color: #555;
+      line-height: 1.7;
+      border-bottom: 1px solid #f0f0f0;
+    }
+
+    .modal-list li:last-child {
+      border-bottom: none;
+    }
+
+    .modal-list li::before {
+      content: '▹';
+      position: absolute;
+      left: 0;
+      color: #667eea;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .modal-list ul {
+      list-style: none;
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .modal-list ul li {
+      padding: 8px 0 8px 25px;
+      border-bottom: none;
+      font-size: 15px;
+    }
+
+    .modal-list ul li::before {
+      content: '◦';
+      font-size: 18px;
+    }
+
+    .modal-metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      margin-top: 25px;
+    }
+
+    .modal-metric-card {
+      background: linear-gradient(135deg, #f8f9ff, #ffffff);
+      padding: 25px;
+      border-radius: 12px;
+      text-align: center;
+      border: 2px solid #e8ecff;
+    }
+
+    .modal-metric-value {
+      font-size: 32px;
+      font-weight: 800;
+      color: #667eea;
+      margin-bottom: 8px;
+    }
+
+    .modal-metric-label {
+      font-size: 14px;
+      color: #666;
+      font-weight: 600;
+    }
+
+    .tech-stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 15px;
+    }
+
+    .tech-tag {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Results table styling */
+    .results-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      font-size: 15px;
+    }
+
+    .results-table th,
+    .results-table td {
+      border: 1px solid #e0e0e0;
+      padding: 12px;
+      text-align: left;
+    }
+
+    .results-table th {
+      background: linear-gradient(135deg, #f8f9ff, #ffffff);
+      color: #667eea;
+      font-weight: 700;
+    }
+
+    .results-table td:nth-child(2),
+    .results-table td:nth-child(3),
+    .results-table td:nth-child(4) {
+      text-align: right;
+    }
+
+    .results-table tbody tr:nth-child(even) {
+      background: #fafafa;
+    }
+
+    .results-table tbody tr:hover {
+      background: #f8f9ff;
+    }
+
+    .languages-section {
+      background: linear-gradient(135deg, #f8f9ff, #fff);
+      padding: 50px;
+      border-radius: 20px;
+      text-align: center;
+    }
+
+    .languages-list {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: 30px;
+    }
+
+    .language-item {
+      background: white;
+      padding: 20px 35px;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: 600;
+      color: #667eea;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      transition: all 0.3s ease;
+    }
+
+    .language-item:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+    }
+
+    .cta-section {
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 80px 40px;
+      text-align: center;
+      color: white;
+      border-radius: 30px;
+      margin: 80px 40px;
+    }
+
+    .cta-section h2 {
+      font-size: 42px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .cta-section p {
+      font-size: 20px;
+      margin-bottom: 40px;
+      opacity: 0.95;
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .footer {
+      background: #1a1a1a;
+      color: white;
+      text-align: center;
+      padding: 50px 40px;
+    }
+
+    .footer p {
+      opacity: 0.7;
+      font-size: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 36px;
+      }
+
+      .hero-content .tagline {
+        font-size: 20px;
+      }
+
+      .hero-content .subtitle {
+        font-size: 16px;
+      }
+
+      .container {
+        padding: 60px 20px;
+      }
+
+      .section-title {
+        font-size: 32px;
+      }
+
+      .about-content {
+        grid-template-columns: 1fr;
+      }
+
+      .skills-container {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-buttons, .cta-buttons {
+        flex-direction: column;
+      }
+
+      .btn {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cta-section {
+        margin: 40px 20px;
+        padding: 60px 30px;
+      }
+
+      .cta-section h2 {
+        font-size: 32px;
+      }
+
+      .nutshell-tabs {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nutshell-tabs .tab {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .results-table {
+        font-size: 13px;
+      }
+
+      .results-table th,
+      .results-table td {
+        padding: 8px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-content">
+      <img src="Profile.png" alt="Gauri Advani" class="profile-image">
+      <h1>Hi, I'm Gauri Advani</h1>
+      <p class="tagline">Product Manager</p>
+      <p class="subtitle">
+        
+      </p>
+      <div class="hero-buttons">
+        <a href="Gauri Advani Resume.pdf" target="_blank" class="btn">
+          <i class="fas fa-file-pdf"></i> View Resume
+        </a>
+        <a href="mailto:gauriadvani20@gmail.com" class="btn">
+          <i class="fas fa-envelope"></i> Get in Touch
+        </a>
+        <a href="https://www.linkedin.com/in/gauri-advani-87ba73148" target="_blank" class="btn">
+          <i class="fab fa-linkedin"></i> LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <i class="fas fa-chevron-down"></i>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <div class="main-content">
+    <div class="container">
+      <!-- About Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p>
+              With 4.5 years of experience in Product Development, Product Launches, and Stakeholder Management, I bring a unique blend of technical expertise and business acumen from my background in Business Administration at DTU.
+            </p>
+            <p>
+              I'm passionate about creating innovative solutions that address real customer needs. At Byju's, I've successfully led the launch of multiple B2C Platform and CMS products, while channelizing sales funnels through Workshops, Scholarships, and AI-based chatbots.
+            </p>
+            <p>
+              My approach combines data-driven decision making with cross-functional collaboration, ensuring that every product delivers measurable value to users and the business.
+            </p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-card">
+              <div class="stat-number">4.5</div>
+              <div class="stat-label">Years Experience</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">10K+</div>
+              <div class="stat-label">Users Impacted</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">Multiple</div>
+              <div class="stat-label">Product Launches</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-number">B2C</div>
+              <div class="stat-label">Platform Products</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Me in a Nutshell Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Me in a Nutshell</h2>
+          <p class="section-subtitle">
+            A comprehensive overview of my professional journey
+          </p>
+        </div>
+        
+        <div class="nutshell-tabs">
+          <button class="tab active" data-tab="skills">
+            <i class="fas fa-briefcase"></i> Skills
+          </button>
+          <button class="tab" data-tab="experience">
+            <i class="fas fa-suitcase"></i> Experience
+          </button>
+          <button class="tab" data-tab="education">
+            <i class="fas fa-graduation-cap"></i> Education
+          </button>
+        </div>
+
+        <div class="tab-content active" id="tab-skills">
+          <div class="skills-container">
+            <div class="skill-category">
+              <h3><i class="fas fa-lightbulb"></i> Product Management</h3>
+              <ul class="skill-list">
+                <li>Developing user stories & roadmapping</li>
+                <li>Backlog prioritization (RICE Method)</li>
+                <li>Go-to-market strategy</li>
+                <li>Product-market fit validation</li>
+                <li>Post-release analysis</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3><i class="fas fa-chart-line"></i> Analytics & Data</h3>
+              <ul class="skill-list">
+                <li>Data visualization (Tableau, Power BI)</li>
+                <li>A/B testing & experimentation design</li>
+                <li>KPI/metric definition & tracking</li>
+                <li>Front-end/back-end architecture understanding</li>
+                <li>API/integration knowledge</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3><i class="fas fa-tasks"></i> Project Management</h3>
+              <ul class="skill-list">
+                <li>Agile & Scrum methodology</li>
+                <li>Project tools (JIRA, Notion)</li>
+                <li>Sprint planning</li>
+                <li>Cross-functional coordination</li>
+                <li>Timeline and milestone tracking</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3><i class="fas fa-users"></i> User Research</h3>
+              <ul class="skill-list">
+                <li>User research & usability testing</li>
+                <li>Persona development</li>
+                <li>Journey mapping</li>
+                <li>Customer journey optimization</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3><i class="fas fa-palette"></i> Design & UX</h3>
+              <ul class="skill-list">
+                <li>Wireframing & prototyping (Figma, Balsamiq)</li>
+                <li>Interaction design basics</li>
+                <li>Mobile-first & responsive design</li>
+                <li>Customer journey optimization</li>
+              </ul>
+            </div>
+
+            <div class="skill-category">
+              <h3><i class="fas fa-comments"></i> Leadership & Communication</h3>
+              <ul class="skill-list">
+                <li>Storytelling with data</li>
+                <li>Conflict resolution & negotiation</li>
+                <li>Executive stakeholder communication</li>
+                <li>Mentoring and coaching teams</li>
+                <li>Product onboarding</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-experience">
+          <div class="experience-card">
+            <h3><i class="fas fa-briefcase"></i> Product Manager</h3>
+            <div class="date">BYJU'S (Think & Learn Pvt. Ltd.) | May 2020 - Nov 2023</div>
+            <p>
+              Handled complete product launches, driving increased user engagement on online platforms and boosting sales leads through strategic feature enhancements and optimized user journeys. Led cross-functional teams to deliver multiple B2C Platform and CMS products, while channelizing sales funnels through Workshops, Scholarships, and AI-based chatbots.
+            </p>
+          </div>
+
+          <div class="experience-card">
+            <h3><i class="fas fa-briefcase"></i> Project Manager</h3>
+            <div class="date">BYJU'S (Think & Learn Pvt. Ltd.) | Jun 2019 - Apr 2020</div>
+            <p>
+              Drove strategic initiatives to boost user retention by combining data-driven insights with cross-functional execution, improving user experience, engagement, and long-term platform loyalty. Focused on analyzing user behavior patterns and implementing targeted improvements.
+            </p>
+          </div>
+        </div>
+
+        <div class="tab-content" id="tab-education">
+          <div class="education-card">
+            <h3><i class="fas fa-graduation-cap"></i> Masters of Business Administration</h3>
+            <div class="date">DTU – Delhi Technological University | 2017 - 2019</div>
+            <p>
+              Specialized in business strategy, product management, and organizational leadership. Developed strong foundation in analytical thinking, market research, and strategic planning that has been instrumental in my product management career.
+            </p>
+          </div>
+
+          <div class="education-card">
+            <h3><i class="fas fa-graduation-cap"></i> Bachelor of Commerce</h3>
+            <div class="date">The IIS University | 2013 - 2016</div>
+            <p>
+              Built fundamental knowledge in business administration, accounting, and economics. This foundation provided essential understanding of business operations and financial principles.
+            </p>
+          </div>
+        </div>
+      </section>
+
+       <!-- Projects Section -->
+      <section class="section">
+        <div class="section-header">
+          <h2 class="section-title">Key Projects</h2>
+          <p class="section-subtitle">
+            Driving measurable impact through innovative product solutions
+          </p>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <div class="project-card">
+            <div class="project-header">
+              <div class="project-title">Improved Sales Funnel via Workshop</div>
+              <div class="project-subtitle">Byju's Exam Preparation Platform</div>
+            </div>
+            <div class="project-body">
+              <p class="project-description">
+                Improved sales lead quality and shorten the conversion cycle for new sign-ups on our exam preparation platform.
+              </p>
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <div class="metric-value">↑40%</div>
+                  <div class="metric-label">Lead Quality</div>
+                </div>
+                <div class="metric-item">
+                  <div class="metric-value">↓50%</div>
+                  <div class="metric-label">Conversion Time</div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn-view-details" onclick="openModal('project1')">
+                  <i class="fas fa-info-circle"></i> View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card">
+            <div class="project-header">
+              <div class="project-title">Improved Online Class Platform</div>
+              <div class="project-subtitle">Enhanced Classroom Experience & Engagement</div>
+            </div>
+            <div class="project-body">
+              <p class="project-description">
+                Transformed live classroom experience through interactive features, improving student-faculty engagement and platform stickiness.
+              </p>
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <div class="metric-value">+20%</div>
+                  <div class="metric-label">Engagement QoQ</div>
+                </div>
+                <div class="metric-item">
+                  <div class="metric-value">+12%</div>
+                  <div class="metric-label">Session Duration</div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn-view-details" onclick="openModal('project2')">
+                  <i class="fas fa-info-circle"></i> View Details
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card">
+            <div class="project-header">
+              <div class="project-title">Content Management System (CMS) Launch</div>
+              <div class="project-subtitle">Internal Platform for Course & Content Creation</div>
+            </div>
+            <div class="project-body">
+              <p class="project-description">
+                Built a centralized CMS enabling internal teams to create, manage, and publish courses independently, reducing engineering dependency.
+              </p>
+              <div class="project-metrics">
+                <div class="metric-item">
+                  <div class="metric-value">95%</div>
+                  <div class="metric-label">Less Eng. Dependency</div>
+                </div>
+                <div class="metric-item">
+                  <div class="metric-value">70%</div>
+                  <div class="metric-label">Faster Creation</div>
+                </div>
+              </div>
+              <div class="project-actions">
+                <button class="btn-view-details" onclick="openModal('project3')">
+                  <i class="fas fa-info-circle"></i> View Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Languages Section -->
+      <section class="section">
+        <div class="languages-section">
+          <h2 class="section-title">Languages</h2>
+          <div class="languages-list">
+            <div class="language-item">🇬🇧 English</div>
+            <div class="language-item">🇮🇳 Hindi</div>
+            <div class="language-item">🇩🇪 German</div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+        <!-- CTA Section -->
+    <section class="cta-section">
+      <h2>Let's Build Something Amazing Together</h2>
+      <p>I'm always open to discussing new projects, opportunities, or collaborations.</p>
+      <div class="cta-buttons">
+        <a href="mailto:gauriadvani20@gmail.com" class="btn">
+          <i class="fas fa-envelope"></i> Email Me
+        </a>
+        <a href="https://www.linkedin.com/in/gauri-advani-87ba73148" target="_blank" class="btn">
+          <i class="fab fa-linkedin"></i> Connect on LinkedIn
+        </a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>© 2024 Gauri Advani. Crafted with passion for product excellence.</p>
+    </footer>
+  </div>
+
+  <!-- Modals for Project Details -->
+  <!-- Project 1 Modal -->
+  <div id="project1Modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('project1')">&times;</button>
+        <h2 class="modal-title">Improved Sales Funnel via Workshop</h2>
+        <p class="modal-subtitle">Byju's Exam Preparation Platform</p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> 📌 Overview
+          </h3>
+          <p><strong>Goal:</strong> Improve sales lead quality and shorten the conversion cycle for new sign-ups on our exam preparation platform.</p>
+          <p><strong>Role:</strong> Product Manager</p>
+          <p><strong>Timeline:</strong> Q3 2021 – Q1 2022</p>
+          <p><strong>Team:</strong> PM, Sales Ops, Design, Engineering, Marketing</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-exclamation-triangle"></i> Problem Statement
+          </h3>
+          <ul class="modal-list">
+            <li>Sales teams were receiving low-quality leads through Salesforce.</li>
+            <li>Majority of new sign-ups were not genuinely interested in purchasing courses.</li>
+            <li>This led to low conversion rates (6–7%) and delayed conversions (avg. 7 days) post-signup.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> Goal & Metric
+          </h3>
+          <ul class="modal-list">
+            <li>Improve lead-to-conversion quality.</li>
+            <li>Reduce time-to-conversion from 7 → 3 days.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-cogs"></i> Key Skills
+          </h3>
+          <div class="tech-stack">
+            <span class="tech-tag">Product Management</span>
+            <span class="tech-tag">User Research</span>
+            <span class="tech-tag">Sales Flow</span>
+            <span class="tech-tag">Stakeholder Management</span>
+            <span class="tech-tag">GTM</span>
+            <span class="tech-tag">UAT</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-tasks"></i> Description
+          </h3>
+          <p>To identify and engage high-intent users early, I proposed and launched a Workshop Funnel — a guided qualification mechanism embedded in the onboarding journey.</p>
+          
+          <p><strong>Key Actions:</strong></p>
+          <ul class="modal-list">
+            <li>Introduced a "Workshop" card on the homepage, visible immediately after signup.</li>
+            <li>Created exam-specific workshops (e.g., "Top Tips for Cracking SSC Exams") to attract motivated learners.</li>
+            <li>Scheduled workshops within 2–3 days post-signup to maintain engagement.</li>
+            <li>Sent automated nudges and push notifications to drive attendance.</li>
+            <li>Qualified leads based on workshop participation:
+              <ul>
+                <li>Watched ≥ 30 minutes → high intent</li>
+                <li>Auto-synced to Salesforce for priority sales follow-up</li>
+              </ul>
+            </li>
+          </ul>
+
+          <p>This flow helped the sales team focus on genuinely interested users and personalize conversations based on the workshop attended.</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-chart-line"></i> Result
+          </h3>
+          <ul class="modal-list">
+            <li>+40% increase in qualified leads in Salesforce</li>
+            <li>+6% absolute increase in conversion rate (6–7% → 13%)</li>
+            <li>Signup-to-conversion time reduced from 7 days to 3 days</li>
+            <li>Improved sales efficiency through better prioritization</li>
+          </ul>
+
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Before</th>
+                <th>Target</th>
+                <th>After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Lead-to-conversion rate</td>
+                <td>6–7%</td>
+                <td>12–13%</td>
+                <td>✅ 13%</td>
+              </tr>
+              <tr>
+                <td>Signup-to-conversion time</td>
+                <td>7 days</td>
+                <td>3 days</td>
+                <td>✅ 3 days</td>
+              </tr>
+              <tr>
+                <td>Qualified leads (Salesforce)</td>
+                <td>Baseline</td>
+                <td>+30%</td>
+                <td>✅ +40%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 2 Modal -->
+  <div id="project2Modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('project2')">&times;</button>
+        <h2 class="modal-title">Improved Online Class Platform</h2>
+        <p class="modal-subtitle">Enhanced Classroom Experience & Engagement</p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> 📌 Overview
+          </h3>
+          <p><strong>Goal:</strong> Improve classroom interactivity, student–faculty engagement, and overall platform experience across mobile app, website, and backend.</p>
+          <p><strong>Role:</strong> Product Manager</p>
+          <p><strong>Timeline:</strong> Q2 2022 – Q1 2023</p>
+          <p><strong>Team:</strong> Product, Tech (Backend + App + Web), Design, QA, Business, Operations</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-exclamation-triangle"></i> Problem Statement
+          </h3>
+          <p>The platform's live class experience was minimal and outdated, leading to low engagement and limited learning outcomes.</p>
+          <ul class="modal-list">
+            <li>Classroom interface was dull and non-interactive.</li>
+            <li>Students joined → attended → left, with no real-time interaction with faculty.</li>
+            <li>No option to ask doubts within the class.</li>
+            <li>No feedback or rating flow to evaluate faculty performance.</li>
+            <li>Class engagement was extremely low (some classes reported &lt;5% active participation).</li>
+            <li>Competing ed-tech platforms offered superior interactive live class experiences.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> Goal & Metric
+          </h3>
+          <ul class="modal-list">
+            <li>Improve the overall classroom experience through interactive features.</li>
+            <li>Increase student engagement & retention during live sessions.</li>
+          </ul>
+          <p><strong>Primary Metric:</strong> Increase in class engagement rate</p>
+          <p><strong>Secondary Metrics:</strong> Feature usage, session duration, feedback submission rate</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-cogs"></i> Key Skills
+          </h3>
+          <div class="tech-stack">
+            <span class="tech-tag">Product Strategy</span>
+            <span class="tech-tag">A/B Testing</span>
+            <span class="tech-tag">MVP Launch</span>
+            <span class="tech-tag">Data Analysis</span>
+            <span class="tech-tag">Cross-functional Collaboration</span>
+            <span class="tech-tag">User Experience Optimization</span>
+            <span class="tech-tag">Agile Execution</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-tasks"></i> Description
+          </h3>
+          <p>To transform the live classroom into an engaging, two-way interactive environment, I led the development and rollout of multiple high-impact features across backend, mobile, and web platforms.</p>
+          
+          <p><strong>🔧 Key Actions</strong></p>
+          
+          <p><strong>1. Introduced Live Interaction Features</strong></p>
+          <ul class="modal-list">
+            <li><strong>Live Call & Live Chat:</strong> Enabled real-time participation between students and faculty.</li>
+            <li><strong>Doubts Module:</strong> Created an in-class structured flow for students to submit doubts and for faculty to address them instantly.</li>
+          </ul>
+
+          <p><strong>2. Boosted Engagement & Personalization</strong></p>
+          <ul class="modal-list">
+            <li><strong>Picture-in-Picture (PiP):</strong> Allowed students to multitask while staying connected to the class.</li>
+            <li><strong>Bookmark & Add Notes:</strong> Provided tools for students to track important moments and revisit concepts.</li>
+          </ul>
+
+          <p><strong>3. Created Feedback Loops</strong></p>
+          <ul class="modal-list">
+            <li><strong>Rating & Feedback System:</strong> Helped build performance insights and enabled faculty quality improvements.</li>
+          </ul>
+
+          <p><strong>4. Incremental Rollouts & Experimentation</strong></p>
+          <ul class="modal-list">
+            <li>Launched each feature as MVP, gathered usage insights, and iterated rapidly.</li>
+            <li>Used A/B testing to validate UI variations and interaction patterns.</li>
+            <li>Conducted phased rollouts to control risk and measure incremental impact.</li>
+          </ul>
+
+          <p><strong>5. Cross-functional Leadership</strong></p>
+          <ul class="modal-list">
+            <li>Worked closely with Design to reconstruct the classroom UI/UX.</li>
+            <li>Collaborated with backend & frontend teams to optimize live streaming, chat infra, and load handling.</li>
+            <li>Coordinated with Business & Operations to understand classroom behavior patterns and prioritize feature development.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-chart-line"></i> Result
+          </h3>
+          <p>A significantly more interactive and modern live class experience.</p>
+          <ul class="modal-list">
+            <li>+20% quarter-on-quarter increase in class engagement</li>
+            <li>Higher student–faculty interaction rates</li>
+            <li>Improved faculty performance evaluation via structured feedback</li>
+            <li>Increased session duration and platform stickiness</li>
+          </ul>
+
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Before</th>
+                <th>After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Class Engagement</td>
+                <td>&lt;5% in some classes</td>
+                <td>+20% QoQ</td>
+              </tr>
+              <tr>
+                <td>Doubts Asked per Class</td>
+                <td>Very low</td>
+                <td>3× increase</td>
+              </tr>
+              <tr>
+                <td>Feedback Submission</td>
+                <td>None</td>
+                <td>60% submission rate</td>
+              </tr>
+              <tr>
+                <td>Session Duration</td>
+                <td>Baseline</td>
+                <td>+12% improvement</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Project 3 Modal -->
+  <div id="project3Modal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button class="modal-close" onclick="closeModal('project3')">&times;</button>
+        <h2 class="modal-title">Content Management System (CMS) Launch</h2>
+        <p class="modal-subtitle">Internal Platform for Course & Content Creation</p>
+      </div>
+      <div class="modal-body">
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> 📌 Overview
+          </h3>
+          <p><strong>Goal:</strong> Build a centralized Content Management System (CMS) enabling internal teams to create, manage, and publish courses and test series across app and web.</p>
+          <p><strong>Role:</strong> Product Manager</p>
+          <p><strong>Timeline:</strong> Q2 2020 – Q4 2021</p>
+          <p><strong>Team:</strong> Product, Backend, Design, QA, Operations</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-exclamation-triangle"></i> Problem Statement
+          </h3>
+          <p>To sell learning products such as courses and test series, ops teams needed a scalable and structured way to create and manage academic content.</p>
+          <ul class="modal-list">
+            <li>There was no unified system to create courses, chapters, lessons, or tests.</li>
+            <li>Ops teams relied on manual processes, spreadsheets, and developer dependencies.</li>
+            <li>Content updates were slow, error-prone, and required engineering intervention.</li>
+            <li>Business growth was limited by the inability to quickly launch or modify course packages.</li>
+          </ul>
+          <p>This created delays in GTM timelines and made content operations inefficient and non-scalable.</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-bullseye"></i> Goal & Metric
+          </h3>
+          <ul class="modal-list">
+            <li>Build an end-to-end CMS for fast, reliable, and independent content creation.</li>
+            <li>Reduce dependency on the engineering team for content updates.</li>
+            <li>Improve time-to-market for launching new learning products.</li>
+          </ul>
+          <p><strong>Primary Metric:</strong> Reduced content creation time</p>
+          <p><strong>Secondary Metrics:</strong> Decrease in engineering dependency, number of courses created independently by ops</p>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-cogs"></i> Key Skills
+          </h3>
+          <div class="tech-stack">
+            <span class="tech-tag">Product Strategy</span>
+            <span class="tech-tag">Workflow Design</span>
+            <span class="tech-tag">Backend Understanding</span>
+            <span class="tech-tag">API Collaboration</span>
+            <span class="tech-tag">User Research</span>
+            <span class="tech-tag">Documentation</span>
+            <span class="tech-tag">Stakeholder Management</span>
+            <span class="tech-tag">Agile Delivery</span>
+          </div>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-tasks"></i> Description
+          </h3>
+          <p>I led the complete product development of a robust Content Management System within our internal backend platform, enabling content teams to independently manage all learning products.</p>
+          
+          <p><strong>🧩 Key Actions</strong></p>
+          
+          <p><strong>1. Defined the End-to-End Content Workflow</strong></p>
+          <ul class="modal-list">
+            <li>Mapped the complete lifecycle: course → modules → lessons → videos → tests → metadata → price → publish.</li>
+            <li>Collaborated with operations to understand content creation pain points and ideal workflows.</li>
+          </ul>
+
+          <p><strong>2. Designed Scalable CMS Architecture</strong></p>
+          <ul class="modal-list">
+            <li>Created UI/UX for hierarchical content creation (Course → Chapter → Topic).</li>
+            <li>Introduced reusable templates for lesson types (video, PDF, quiz).</li>
+            <li>Added tagging, difficulty levels, course versions, and visibility controls.</li>
+          </ul>
+
+          <p><strong>3. Implemented Publishing Logic</strong></p>
+          <ul class="modal-list">
+            <li>Connected CMS with app + website APIs.</li>
+            <li>Built a real-time preview to show how content will appear to learners.</li>
+            <li>Enabled instant publish, schedule publish, and draft modes.</li>
+          </ul>
+
+          <p><strong>4. Improved Team Efficiency</strong></p>
+          <ul class="modal-list">
+            <li>Removed dependency on developers for every update.</li>
+            <li>Added validation layers, checks, logs, and permissions to avoid errors.</li>
+            <li>Provided training and documentation to ops teams for seamless adoption.</li>
+          </ul>
+
+          <p><strong>5. Cross-functional Coordination</strong></p>
+          <ul class="modal-list">
+            <li>Worked closely with backend & frontend teams to create new APIs and database models.</li>
+            <li>Coordinated with QA for exhaustive testing due to high data volume.</li>
+            <li>Partnered with business stakeholders for launch planning and internal rollouts.</li>
+          </ul>
+        </div>
+
+        <div class="modal-section">
+          <h3 class="modal-section-title">
+            <i class="fas fa-chart-line"></i> Result
+          </h3>
+          <p>A fully functional, scalable CMS that empowered the company to launch and manage courses independently.</p>
+          <ul class="modal-list">
+            <li>95% reduction in engineering dependency for content updates</li>
+            <li>70% faster content creation process</li>
+            <li>Enabled launch of multiple new learning products on app & web</li>
+            <li>Increased internal operational efficiency and reduced GTM timelines</li>
+          </ul>
+
+          <table class="results-table">
+            <thead>
+              <tr>
+                <th>Metric</th>
+                <th>Before</th>
+                <th>After</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Content updates</td>
+                <td>Developer-dependent</td>
+                <td>Fully in Ops control</td>
+              </tr>
+              <tr>
+                <td>Content creation time</td>
+                <td>Slow (manual)</td>
+                <td>70% faster</td>
+              </tr>
+              <tr>
+                <td>Engineering dependency</td>
+                <td>High</td>
+                <td>-95%</td>
+              </tr>
+              <tr>
+                <td>Product launch speed</td>
+                <td>Delayed</td>
+                <td>Significantly accelerated</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Smooth scroll for the indicator
+    document.querySelector('.scroll-indicator').addEventListener('click', function() {
+      document.querySelector('.main-content').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Add fade-in animation on scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    });
+
+    document.querySelectorAll('.section').forEach(section => {
+      section.style.opacity = '0';
+      section.style.transform = 'translateY(30px)';
+      section.style.transition = 'all 0.8s ease-out';
+      observer.observe(section);
+    });
+
+    // Tab functionality for Nutshell section
+    document.querySelectorAll('.nutshell-tabs .tab').forEach(function(tab) {
+      tab.addEventListener('click', function() {
+        // Remove active class from all tabs
+        document.querySelectorAll('.nutshell-tabs .tab').forEach(t => t.classList.remove('active'));
+        
+        // Add active class to clicked tab
+        this.classList.add('active');
+        
+        // Get the target tab content
+        const target = this.getAttribute('data-tab');
+        
+        // Hide all tab contents
+        document.querySelectorAll('.tab-content').forEach(content => {
+          content.classList.remove('active');
+        });
+        
+        // Show target tab content
+        document.getElementById('tab-' + target).classList.add('active');
+      });
+    });
+
+    // Modal Functions
+    function openModal(projectId) {
+      const modal = document.getElementById(projectId + 'Modal');
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden'; // Prevent background scrolling
+    }
+
+    function closeModal(projectId) {
+      const modal = document.getElementById(projectId + 'Modal');
+      modal.classList.remove('active');
+      document.body.style.overflow = ''; // Restore scrolling
+    }
+
+    // Close modal when clicking outside of it
+    window.onclick = function(event) {
+      if (event.target.classList.contains('modal')) {
+        event.target.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(event) {
+      if (event.key === 'Escape') {
+        const activeModal = document.querySelector('.modal.active');
+        if (activeModal) {
+          activeModal.classList.remove('active');
+          document.body.style.overflow = '';
+        }
+      }
+    });
+  </script>
+</body>
+</html>
