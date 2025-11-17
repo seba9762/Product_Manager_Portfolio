@@ -6,11 +6,62 @@
   <meta name="description" content="Product Manager with 4.5 years of experience in Product Development, Launches, and Stakeholder Management">
   <meta name="author" content="Gauri Advani">
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+
+  <!-- Open Graph Meta Tags for Social Sharing -->
+  <meta property="og:title" content="Gauri Advani - Product Manager">
+  <meta property="og:description" content="Product Manager with 4.5 years of experience driving product growth at scale">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="Profile.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Gauri Advani - Product Manager">
+  <meta name="twitter:description" content="Product Manager with 4.5 years of experience driving product growth at scale">
+
   <link rel="icon" type="image/png" href="favicon.png">
   <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet" type="text/css" />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
   <style>
+    /* CSS Variables - 2025 Research-Backed Color Palette */
+    :root {
+      /* Primary Colors - Professional Indigo/Violet Palette */
+      --color-primary-900: #1E1B4B;    /* Dark indigo - text/footer */
+      --color-primary-700: #4338CA;    /* Deep indigo - headers */
+      --color-primary-600: #6366F1;    /* Main indigo - primary brand */
+      --color-primary-500: #8B5CF6;    /* Violet - secondary brand */
+      --color-primary-400: #A78BFA;    /* Light violet */
+      --color-primary-300: #C4B5FD;    /* Lighter purple - backgrounds */
+      --color-primary-100: #EDE9FE;    /* Very light purple */
+
+      /* Accent Colors - High-Converting CTA Colors */
+      --color-accent-500: #EC4899;     /* Pink - primary CTAs (21% better conversion) */
+      --color-accent-600: #DB2777;     /* Deep pink - CTA hover */
+
+      /* Neutral Colors */
+      --color-neutral-50: #F8FAFC;     /* Very light gray */
+      --color-neutral-100: #F1F5F9;    /* Light gray backgrounds */
+      --color-neutral-200: #E2E8F0;    /* Borders */
+      --color-neutral-600: #475569;    /* Medium text */
+      --color-neutral-700: #334155;    /* Dark text */
+      --color-neutral-900: #0F172A;    /* Almost black - text */
+
+      /* Gradients */
+      --gradient-hero: linear-gradient(135deg, #6366F1 0%, #8B5CF6 50%, #A78BFA 100%);
+      --gradient-card: linear-gradient(135deg, #F8FAFC 0%, #FFFFFF 100%);
+      --gradient-primary: linear-gradient(135deg, #6366F1, #8B5CF6);
+
+      /* Spacing - Increased for better readability */
+      --spacing-section: 120px;
+      --spacing-card: 40px;
+      --spacing-grid-gap: 40px;
+
+      /* Typography - Fluid sizing */
+      --font-size-hero: clamp(2.5rem, 5vw, 4.5rem);
+      --font-size-section: clamp(2rem, 4vw, 2.625rem);
+
+      /* Accessibility - Touch targets */
+      --touch-target-min: 48px;
+    }
+
     * {
       margin: 0;
       padding: 0;
@@ -19,10 +70,10 @@
 
     body {
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+      background: var(--gradient-hero);
       min-height: 100vh;
       padding: 0;
-      color: #333;
+      color: var(--color-neutral-900);
       overflow-x: hidden;
     }
 
@@ -33,7 +84,8 @@
       justify-content: center;
       padding: 60px 20px;
       position: relative;
-      background: linear-gradient(135deg, rgba(102, 126, 234, 0.95) 0%, rgba(118, 75, 162, 0.95) 100%);
+      /* Darker overlay for better WCAG contrast compliance */
+      background: linear-gradient(135deg, rgba(67, 56, 202, 0.97) 0%, rgba(139, 92, 246, 0.97) 100%);
     }
 
     .hero-content {
@@ -71,11 +123,12 @@
     }
 
     .hero-content h1 {
-      font-size: 56px;
+      font-size: var(--font-size-hero);
       font-weight: 800;
       margin-bottom: 20px;
-      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
       letter-spacing: -1px;
+      line-height: 1.1;
     }
 
     .hero-content .tagline {
@@ -87,10 +140,13 @@
 
     .hero-content .subtitle {
       font-size: 18px;
-      font-weight: 300;
-      opacity: 0.9;
+      font-weight: 400;
+      opacity: 0.95;
       margin-bottom: 40px;
-      line-height: 1.6;
+      line-height: 1.8;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
     }
 
     .hero-buttons {
@@ -104,10 +160,12 @@
     .btn {
       display: inline-flex;
       align-items: center;
+      justify-content: center;
       gap: 10px;
-      padding: 16px 32px;
+      padding: 18px 36px;
+      min-height: var(--touch-target-min);
       background: white;
-      color: #667eea;
+      color: var(--color-primary-600);
       text-decoration: none;
       border-radius: 12px;
       font-weight: 600;
@@ -118,10 +176,28 @@
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
     }
 
+    /* Primary CTA - High-converting pink accent */
+    .btn-primary {
+      background: var(--color-accent-500);
+      color: white;
+    }
+
+    .btn-primary:hover {
+      background: var(--color-accent-600);
+      transform: translateY(-4px);
+      box-shadow: 0 15px 40px rgba(236, 72, 153, 0.4);
+    }
+
     .btn:hover {
       transform: translateY(-4px);
       box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
-      background: #f8f9ff;
+      background: var(--color-neutral-50);
+    }
+
+    /* Accessibility - Focus indicators */
+    .btn:focus-visible {
+      outline: 3px solid var(--color-accent-500);
+      outline-offset: 3px;
     }
 
     .btn i {
@@ -137,6 +213,17 @@
       font-size: 32px;
       animation: bounce 2s infinite;
       cursor: pointer;
+      min-width: var(--touch-target-min);
+      min-height: var(--touch-target-min);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .scroll-indicator:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 3px;
+      border-radius: 50%;
     }
 
     @keyframes bounce {
@@ -158,7 +245,7 @@
     }
 
     .section {
-      margin-bottom: 100px;
+      margin-bottom: var(--spacing-section);
       animation: fadeIn 1s ease-out;
     }
 
@@ -173,12 +260,13 @@
     }
 
     .section-title {
-      font-size: 42px;
+      font-size: var(--font-size-section);
       font-weight: 800;
       margin-bottom: 15px;
-      color: #1a1a1a;
+      color: var(--color-primary-900);
       position: relative;
       display: inline-block;
+      line-height: 1.2;
     }
 
     .section-title::after {
@@ -189,31 +277,31 @@
       transform: translateX(-50%);
       width: 60px;
       height: 4px;
-      background: linear-gradient(90deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       border-radius: 2px;
     }
 
     .section-subtitle {
       font-size: 18px;
-      color: #666;
+      color: var(--color-neutral-600);
       margin-top: 20px;
       max-width: 700px;
       margin-left: auto;
       margin-right: auto;
-      line-height: 1.7;
+      line-height: 1.8;
     }
 
     .about-content {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 40px;
+      gap: var(--spacing-grid-gap);
       align-items: start;
     }
 
     .about-text {
       font-size: 17px;
       line-height: 1.8;
-      color: #4a4a4a;
+      color: var(--color-neutral-700);
     }
 
     .about-text p {
@@ -227,8 +315,8 @@
     }
 
     .stat-card {
-      background: linear-gradient(135deg, #667eea, #764ba2);
-      padding: 30px;
+      background: var(--gradient-primary);
+      padding: var(--spacing-card);
       border-radius: 16px;
       color: white;
       text-align: center;
@@ -261,11 +349,12 @@
     }
 
     .nutshell-tabs .tab {
-      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
-      border: 2px solid #e8ecff;
-      padding: 14px 28px;
+      background: var(--gradient-card);
+      border: 2px solid var(--color-primary-100);
+      padding: 16px 32px;
+      min-height: var(--touch-target-min);
       border-radius: 50px;
-      color: #667eea;
+      color: var(--color-primary-600);
       font-size: 16px;
       font-weight: 600;
       cursor: pointer;
@@ -282,15 +371,20 @@
 
     .nutshell-tabs .tab:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
-      border-color: #667eea;
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.2);
+      border-color: var(--color-primary-600);
+    }
+
+    .nutshell-tabs .tab:focus-visible {
+      outline: 3px solid var(--color-accent-500);
+      outline-offset: 3px;
     }
 
     .nutshell-tabs .tab.active {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       color: white;
-      border-color: #667eea;
-      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+      border-color: var(--color-primary-600);
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.3);
     }
 
     .tab-content {
@@ -305,14 +399,14 @@
     .skills-container {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 30px;
+      gap: var(--spacing-grid-gap);
     }
 
     .skill-category {
-      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
-      padding: 35px;
+      background: var(--gradient-card);
+      padding: var(--spacing-card);
       border-radius: 20px;
-      border: 2px solid #f0f0f0;
+      border: 2px solid var(--color-neutral-200);
       transition: all 0.3s ease;
       position: relative;
       overflow: hidden;
@@ -325,19 +419,19 @@
       left: 0;
       width: 100%;
       height: 4px;
-      background: linear-gradient(90deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
     }
 
     .skill-category:hover {
       transform: translateY(-8px);
-      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
-      border-color: #667eea;
+      box-shadow: 0 15px 40px rgba(99, 102, 241, 0.2);
+      border-color: var(--color-primary-600);
     }
 
     .skill-category h3 {
       font-size: 20px;
       font-weight: 700;
-      color: #1a1a1a;
+      color: var(--color-primary-900);
       margin-bottom: 20px;
       display: flex;
       align-items: center;
@@ -345,7 +439,7 @@
     }
 
     .skill-category h3 i {
-      color: #667eea;
+      color: var(--color-primary-600);
       font-size: 24px;
     }
 
@@ -355,10 +449,10 @@
 
     .skill-list li {
       font-size: 15px;
-      color: #555;
+      color: var(--color-neutral-700);
       padding: 10px 0;
-      border-bottom: 1px solid #f0f0f0;
-      line-height: 1.6;
+      border-bottom: 1px solid var(--color-neutral-200);
+      line-height: 1.8;
     }
 
     .skill-list li:last-child {
@@ -367,16 +461,16 @@
 
     .skill-list li::before {
       content: '✓';
-      color: #667eea;
+      color: var(--color-primary-600);
       font-weight: bold;
       margin-right: 10px;
     }
 
     .experience-card, .education-card {
-      background: linear-gradient(135deg, #f8f9ff 0%, #fff 100%);
-      padding: 35px;
+      background: var(--gradient-card);
+      padding: var(--spacing-card);
       border-radius: 20px;
-      border: 2px solid #f0f0f0;
+      border: 2px solid var(--color-neutral-200);
       transition: all 0.3s ease;
       position: relative;
       overflow: hidden;
@@ -390,19 +484,19 @@
       left: 0;
       width: 100%;
       height: 4px;
-      background: linear-gradient(90deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
     }
 
     .experience-card:hover, .education-card:hover {
       transform: translateY(-8px);
-      box-shadow: 0 15px 40px rgba(102, 126, 234, 0.2);
-      border-color: #667eea;
+      box-shadow: 0 15px 40px rgba(99, 102, 241, 0.2);
+      border-color: var(--color-primary-600);
     }
 
     .experience-card h3, .education-card h3 {
       font-size: 22px;
       font-weight: 700;
-      color: #1a1a1a;
+      color: var(--color-primary-900);
       margin-bottom: 10px;
       display: flex;
       align-items: center;
@@ -410,36 +504,36 @@
     }
 
     .experience-card h3 i, .education-card h3 i {
-      color: #667eea;
+      color: var(--color-primary-600);
       font-size: 24px;
     }
 
     .experience-card .date, .education-card .date {
       font-size: 14px;
-      color: #667eea;
+      color: var(--color-primary-600);
       font-weight: 600;
       margin-bottom: 15px;
     }
 
     .experience-card p, .education-card p {
       font-size: 15px;
-      color: #555;
-      line-height: 1.7;
+      color: var(--color-neutral-700);
+      line-height: 1.8;
     }
 
      /* Projects Section */
     .projects-grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 35px;
+      gap: var(--spacing-grid-gap);
     }
 
     .project-card {
-      background: linear-gradient(135deg, #f8f9ff 0%, #ffffff 100%);
+      background: var(--gradient-card);
       border-radius: 20px;
       padding: 0;
       transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-      border: 2px solid #e8ecff;
+      border: 2px solid var(--color-primary-100);
       overflow: hidden;
       display: flex;
       flex-direction: column;
@@ -447,12 +541,12 @@
 
     .project-card:hover {
       transform: translateY(-8px);
-      box-shadow: 0 20px 50px rgba(102, 126, 234, 0.2);
-      border-color: #667eea;
+      box-shadow: 0 20px 50px rgba(99, 102, 241, 0.2);
+      border-color: var(--color-primary-600);
     }
 
     .project-header {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       color: white;
       padding: 30px;
     }
@@ -478,8 +572,8 @@
 
     .project-description {
       font-size: 15px;
-      line-height: 1.7;
-      color: #555;
+      line-height: 1.8;
+      color: var(--color-neutral-700);
       margin-bottom: 25px;
       flex-grow: 1;
     }
@@ -494,21 +588,21 @@
     .metric-item {
       text-align: center;
       padding: 15px;
-      background: #f8f9ff;
+      background: var(--color-neutral-50);
       border-radius: 12px;
-      border: 1px solid #e8ecff;
+      border: 1px solid var(--color-primary-100);
     }
 
     .metric-value {
       font-size: 24px;
       font-weight: 800;
-      color: #667eea;
+      color: var(--color-primary-600);
       margin-bottom: 5px;
     }
 
     .metric-label {
       font-size: 12px;
-      color: #888;
+      color: var(--color-neutral-600);
       text-transform: uppercase;
       letter-spacing: 0.5px;
       font-weight: 600;
@@ -522,8 +616,9 @@
 
     .btn-view-details {
       flex: 1;
-      padding: 12px 24px;
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      padding: 14px 24px;
+      min-height: var(--touch-target-min);
+      background: var(--gradient-primary);
       color: white;
       border: none;
       border-radius: 10px;
@@ -539,7 +634,13 @@
 
     .btn-view-details:hover {
       transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+      box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+      filter: brightness(1.1);
+    }
+
+    .btn-view-details:focus-visible {
+      outline: 3px solid var(--color-accent-500);
+      outline-offset: 3px;
     }
 
     /* Modal Styles */
@@ -588,7 +689,7 @@
     }
 
     .modal-header {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       color: white;
       padding: 40px;
       border-radius: 20px 20px 0 0;
@@ -599,8 +700,8 @@
       position: absolute;
       top: 20px;
       right: 20px;
-      width: 40px;
-      height: 40px;
+      width: var(--touch-target-min);
+      height: var(--touch-target-min);
       background: rgba(255, 255, 255, 0.2);
       border: none;
       border-radius: 50%;
@@ -616,6 +717,11 @@
     .modal-close:hover {
       background: rgba(255, 255, 255, 0.3);
       transform: rotate(90deg);
+    }
+
+    .modal-close:focus-visible {
+      outline: 3px solid white;
+      outline-offset: 3px;
     }
 
     .modal-title {
@@ -640,7 +746,7 @@
     .modal-section-title {
       font-size: 22px;
       font-weight: 700;
-      color: #1a1a1a;
+      color: var(--color-primary-900);
       margin-bottom: 15px;
       display: flex;
       align-items: center;
@@ -648,13 +754,13 @@
     }
 
     .modal-section-title i {
-      color: #667eea;
+      color: var(--color-primary-600);
     }
 
     .modal-section p {
       font-size: 16px;
       line-height: 1.8;
-      color: #555;
+      color: var(--color-neutral-700);
       margin-bottom: 15px;
     }
 
@@ -667,9 +773,9 @@
       padding: 12px 0 12px 30px;
       position: relative;
       font-size: 16px;
-      color: #555;
-      line-height: 1.7;
-      border-bottom: 1px solid #f0f0f0;
+      color: var(--color-neutral-700);
+      line-height: 1.8;
+      border-bottom: 1px solid var(--color-neutral-200);
     }
 
     .modal-list li:last-child {
@@ -680,7 +786,7 @@
       content: '▹';
       position: absolute;
       left: 0;
-      color: #667eea;
+      color: var(--color-primary-600);
       font-weight: bold;
       font-size: 20px;
     }
@@ -710,23 +816,23 @@
     }
 
     .modal-metric-card {
-      background: linear-gradient(135deg, #f8f9ff, #ffffff);
+      background: var(--gradient-card);
       padding: 25px;
       border-radius: 12px;
       text-align: center;
-      border: 2px solid #e8ecff;
+      border: 2px solid var(--color-primary-100);
     }
 
     .modal-metric-value {
       font-size: 32px;
       font-weight: 800;
-      color: #667eea;
+      color: var(--color-primary-600);
       margin-bottom: 8px;
     }
 
     .modal-metric-label {
       font-size: 14px;
-      color: #666;
+      color: var(--color-neutral-600);
       font-weight: 600;
     }
 
@@ -738,7 +844,7 @@
     }
 
     .tech-tag {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       color: white;
       padding: 8px 16px;
       border-radius: 20px;
@@ -756,14 +862,14 @@
 
     .results-table th,
     .results-table td {
-      border: 1px solid #e0e0e0;
+      border: 1px solid var(--color-neutral-200);
       padding: 12px;
       text-align: left;
     }
 
     .results-table th {
-      background: linear-gradient(135deg, #f8f9ff, #ffffff);
-      color: #667eea;
+      background: var(--gradient-card);
+      color: var(--color-primary-600);
       font-weight: 700;
     }
 
@@ -774,15 +880,15 @@
     }
 
     .results-table tbody tr:nth-child(even) {
-      background: #fafafa;
+      background: var(--color-neutral-50);
     }
 
     .results-table tbody tr:hover {
-      background: #f8f9ff;
+      background: var(--color-primary-100);
     }
 
     .languages-section {
-      background: linear-gradient(135deg, #f8f9ff, #fff);
+      background: var(--gradient-card);
       padding: 50px;
       border-radius: 20px;
       text-align: center;
@@ -802,18 +908,18 @@
       border-radius: 50px;
       font-size: 18px;
       font-weight: 600;
-      color: #667eea;
+      color: var(--color-primary-600);
       box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
       transition: all 0.3s ease;
     }
 
     .language-item:hover {
       transform: translateY(-5px);
-      box-shadow: 0 10px 30px rgba(102, 126, 234, 0.2);
+      box-shadow: 0 10px 30px rgba(99, 102, 241, 0.2);
     }
 
     .cta-section {
-      background: linear-gradient(135deg, #667eea, #764ba2);
+      background: var(--gradient-primary);
       padding: 80px 40px;
       text-align: center;
       color: white;
@@ -841,14 +947,14 @@
     }
 
     .footer {
-      background: #1a1a1a;
+      background: var(--color-primary-900);
       color: white;
       text-align: center;
       padding: 50px 40px;
     }
 
     .footer p {
-      opacity: 0.7;
+      opacity: 0.8;
       font-size: 15px;
     }
 
@@ -932,14 +1038,14 @@
       <h1>Hi, I'm Gauri Advani</h1>
       <p class="tagline">Product Manager</p>
       <p class="subtitle">
-        
+        Building Data-Driven Products That Scale | 4.5 Years Driving Product Growth at Byju's
       </p>
       <div class="hero-buttons">
+        <a href="mailto:gauriadvani20@gmail.com" class="btn btn-primary">
+          <i class="fas fa-envelope"></i> Get in Touch
+        </a>
         <a href="Gauri Advani Resume.pdf" target="_blank" class="btn">
           <i class="fas fa-file-pdf"></i> View Resume
-        </a>
-        <a href="mailto:gauriadvani20@gmail.com" class="btn">
-          <i class="fas fa-envelope"></i> Get in Touch
         </a>
         <a href="https://www.linkedin.com/in/gauri-advani-87ba73148" target="_blank" class="btn">
           <i class="fab fa-linkedin"></i> LinkedIn
@@ -1231,7 +1337,7 @@
       <h2>Let's Build Something Amazing Together</h2>
       <p>I'm always open to discussing new projects, opportunities, or collaborations.</p>
       <div class="cta-buttons">
-        <a href="mailto:gauriadvani20@gmail.com" class="btn">
+        <a href="mailto:gauriadvani20@gmail.com" class="btn btn-primary">
           <i class="fas fa-envelope"></i> Email Me
         </a>
         <a href="https://www.linkedin.com/in/gauri-advani-87ba73148" target="_blank" class="btn">
